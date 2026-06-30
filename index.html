@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MP Bot - Automation Engine</title>
+
+<style>
+body {
+    margin: 0;
+    background: #0B0F1A;
+    color: white;
+    font-family: Arial;
+    overflow: hidden;
+}
+
+/* background glow */
+.glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, #6C5CE7, transparent 60%);
+    filter: blur(80px);
+    opacity: 0.2;
+    top: -150px;
+    left: -150px;
+}
+
+/* center */
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+/* logo */
+.logo {
+    font-size: 80px;
+    font-weight: bold;
+    letter-spacing: 6px;
+    background: linear-gradient(90deg, #6C5CE7, #00D2FF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+.tagline {
+    margin-top: 20px;
+    font-size: 22px;
+    opacity: 0.85;
+}
+
+.sub {
+    margin-top: 15px;
+    font-size: 14px;
+    opacity: 0.6;
+    max-width: 500px;
+}
+
+.badges {
+    margin-top: 30px;
+}
+
+.badge {
+    display: inline-block;
+    margin: 5px;
+    padding: 6px 14px;
+    border: 1px solid #333;
+    border-radius: 999px;
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.cta {
+    margin-top: 40px;
+    padding: 14px 28px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #6C5CE7, #00D2FF);
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cta:hover {
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow"></div>
+
+<div class="container">
+
+    <div class="logo">MP BOT</div>
+
+    <div class="tagline">Think. Trigger. Execute.</div>
+
+    <div class="sub">
+        MP Bot is an AI-powered automation layer for messaging, crypto workflows, and developer APIs.
+        Built for modern digital systems.
+    </div>
+
+    <div class="badges">
+        <span class="badge">AI Engine</span>
+        <span class="badge">Telegram Native</span>
+        <span class="badge">Crypto Automation</span>
+        <span class="badge">API Layer</span>
+    </div>
+
+    <a class="cta" href="https://t.me/mpbot">Launch System</a>
+
+</div>
+
+</body>
+</html>
